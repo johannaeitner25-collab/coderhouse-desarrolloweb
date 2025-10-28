@@ -1,0 +1,143 @@
+body {
+    color: rgb(238, 20, 172);
+    background-color: bisque;
+
+}
+
+.titulo-seccion {
+    display: block;
+    color: rgb(240, 53, 181);
+    font-size: 35px;
+    margin: 10px;
+    font-family: "Lobster", sans-serif;
+}
+
+.parrafos-titulo {
+    color: rgb(184, 55, 184);
+    font-weight: bold;
+}
+
+.derechos {
+    color: darksalmon;
+    font-size: 15px;
+
+}
+
+
+header {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+
+header nav ul li a {
+    color: rgb(237, 9, 237);
+    text-decoration: none;
+    font-family: "Lobster", sans-serif;
+    gap: 50px;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 20px;
+    border: 2px solid white;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+
+
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+
+}
+
+
+
+
+.redes-sociales {
+    list-style: none;
+    display: inline;
+    height: svh;
+    width: auto;
+    display: flex;
+    gap: 20px;
+
+}
+
+
+.img {
+    height: 5vh;
+}
+
+header {
+    height: vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background-color: bisque;
+
+}
+
+footer {
+    height: 30vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.imgwapp {
+    height: 8vh;
+    width: auto;
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+}
+
+.imglogo {
+    height: 25vh;
+    width: auto;
+}
+
+.parrafos {
+    display:block;
+    justify-content: center;
+    margin: 30px;
+    padding: 20px;
+    background-color: antiquewhite;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+.orig-comienzos {
+    display: flex;
+    justify-content: center;
+    font-family: "Lobster", sans-serif;
+}
+
+form {
+    display: flex;
+    flex-flow: column wrap;
+    width: 30vw;
+}
+
+.cono {
+    width: 20vw ;
+}
+
+.main-contacto {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+}
